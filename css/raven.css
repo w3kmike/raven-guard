@@ -61,7 +61,7 @@
 
 /* ---------- reset ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 70px; /* sticky header */ }
 body {
   margin: 0;
   background: var(--night);
@@ -399,7 +399,7 @@ form.sent .form-ok { display: block; }
   pointer-events: none;
   opacity: 0.7;
 }
-.site-head, main, .site-foot { position: relative; z-index: 1; }
+main, .site-foot { position: relative; z-index: 1; }
 /* bands stay opaque so the mesh shows only on night sections */
 .band { background: var(--vault); }
 
@@ -457,7 +457,7 @@ form.sent .form-ok { display: block; }
   body { font-size: 16px; }
   .hero .wrap { grid-template-columns: 1fr; }
   .hero-mark { justify-self: start; width: min(55%, 220px); order: -1; }
-  .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; padding: 8px var(--gutter) 16px; background: rgba(22, 22, 29, 0.97); border-bottom: 1px solid var(--line); }
+  .nav { display: none; max-height: calc(100dvh - 70px); overflow-y: auto; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; padding: 8px var(--gutter) 16px; background: rgba(22, 22, 29, 0.97); border-bottom: 1px solid var(--line); }
   .nav.open { display: flex; }
   .menu-btn { display: inline-grid; place-items: center; margin-left: auto; width: 40px; height: 40px; background: transparent; border: 1px solid var(--line-strong); border-radius: var(--nub); cursor: pointer; }
   .menu-btn svg { width: 20px; height: 20px; stroke: var(--bone); fill: none; stroke-width: 1.8; stroke-linecap: round; }
